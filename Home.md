@@ -44,5 +44,11 @@ Head command in Kali:
 ![WhatsApp Image 2024-07-17 at 18 47 48](https://github.com/user-attachments/assets/9dae7d08-99db-4819-a2ec-3846b6180224)
 
 PS:
+* It shows the process were currently running in the cureent shell.
+![WhatsApp Image 2024-07-17 at 18 47 48 (1)](https://github.com/user-attachments/assets/10dfe651-8e1d-4a0e-90b3-6d627f359187)
+PS aux:
+* It shows the process were currently running in the whole system.
+![WhatsApp Image 2024-07-17 at 18 47 49](https://github.com/user-attachments/assets/3eb3c993-ec07-4773-a18b-76ab8f701a41)
 
-
+TBom:
+Installation of the tbomb.
