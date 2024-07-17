@@ -16,4 +16,33 @@ Wireshark:
 ![Screenshot_2024-07-15_05_03_07](https://github.com/user-attachments/assets/1c272b69-2c51-49af-9213-d8f282852f7e)
 * in the above screenshot that shows the result of the search, in that there link that we login page click on that.
 ![Screenshot_2024-07-15_05_05_37](https://github.com/user-attachments/assets/9f2df443-0ed8-4923-ba78-a1db25b7ca24)
-* in that screenshot that shows the username and password we entered in that website. And this was completed.
+* in that screenshot that shows the username and password we entered in that web site. And this was completed.
+
+Burpsuite:
+* Open the Burpsuite in the kali linux, there is a proxy tab in that intercepter is to be off
+![WhatsApp Image 2024-07-17 at 18 47 38](https://github.com/user-attachments/assets/a0ab222c-e472-4899-a79e-0a96a248175f)
+* Open the browser terminal, type testfire.net. There is a signin tab enter the username and password, go to the burosuite and turn on the intercept, then login
+![WhatsApp Image 2024-07-17 at 18 47 38 (1)](https://github.com/user-attachments/assets/ecfae089-9544-4cdc-84c3-9c4bca267798)
+* The burpsuite were capture the login details, send that to the intruder by right click.
+![WhatsApp Image 2024-07-17 at 18 47 39](https://github.com/user-attachments/assets/8455a729-634e-429c-8aaf-83c6af770965)
+* Highlight the password and click the add button.
+![WhatsApp Image 2024-07-17 at 18 47 40](https://github.com/user-attachments/assets/858b8718-08f7-4067-83e8-46d0b7e176cb)
+* there is a payload tab and upload the xss payload by download from online resource.
+![WhatsApp Image 2024-07-17 at 18 47 41](https://github.com/user-attachments/assets/8feb3f3b-bf07-4957-b895-124ecb6d683a)
+* By the end click the 'start attack' and the scanning process will be held. if the length might be change then the password were be changed.
+![WhatsApp Image 2024-07-17 at 18 47 42](https://github.com/user-attachments/assets/d18577cb-3d02-45d3-96e7-0758d911c94d)
+
+Head command in Kali:
+* Create a text file and save in a folder.
+* Go to the command terminal and enter the command: head "Text file name.txt", it will show the first 10 row of entries in that text file.
+![WhatsApp Image 2024-07-17 at 18 47 46](https://github.com/user-attachments/assets/a31e071a-5fa6-461c-ba05-3ddcb8d654bf)
+* For so the all the entries use the command: cat "Text file name.txt"
+![WhatsApp Image 2024-07-17 at 18 47 47](https://github.com/user-attachments/assets/577b0d2c-14e7-4aa0-a4a3-c0fafec2b345)
+* If you want to show the details by the entry size you may use the command: head -"Length" "Text file name.txt".
+![WhatsApp Image 2024-07-17 at 18 47 47 (1)](https://github.com/user-attachments/assets/70a19331-a884-4573-8e2b-c30af5f569f1)
+* If you want to show the entries by number wise you may use the command: nl "Text file name.txt"
+![WhatsApp Image 2024-07-17 at 18 47 48](https://github.com/user-attachments/assets/9dae7d08-99db-4819-a2ec-3846b6180224)
+
+PS:
+
+
