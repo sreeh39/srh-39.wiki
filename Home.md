@@ -45,6 +45,7 @@ Head command in Kali:
 
 PS:
 * It shows the process were currently running in the cureent shell.
+
 ![WhatsApp Image 2024-07-17 at 18 47 48 (1)](https://github.com/user-attachments/assets/10dfe651-8e1d-4a0e-90b3-6d627f359187)
 
 PS aux:
