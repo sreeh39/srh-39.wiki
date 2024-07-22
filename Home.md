@@ -53,4 +53,20 @@ PS aux:
 ![WhatsApp Image 2024-07-17 at 18 47 49](https://github.com/user-attachments/assets/3eb3c993-ec07-4773-a18b-76ab8f701a41)
 
 TBom:
-Installation of the tbomb.
+Installation of the tbomb:
+1) sudo apt install git clone github.com/TheSpeedx/TBomb.git
+
+After that Tbomb were automatically installed type a command: bash TBomb.sh
+then its go the root directory of tbomb
+![1](https://github.com/user-attachments/assets/2a6257ef-4ec6-41a7-9a06-dbd473131cfc)
+Then it ask certain details fill that
+![2](https://github.com/user-attachments/assets/049e24e6-d537-4010-a220-f223620f1047)
+Finally tbomb were run by the following details you provide
+![3](https://github.com/user-attachments/assets/8439c173-a4b5-4e25-a17c-2e98800b69f6)
+
+Steginography:
+
+
+
+
+
