@@ -65,8 +65,11 @@ Finally tbomb were run by the following details you provide
 ![3](https://github.com/user-attachments/assets/8439c173-a4b5-4e25-a17c-2e98800b69f6)
 
 Steginography:
-
-
-
-
-
+opEN a commend terminal in windows
+save a jpg and txt in any folder of your pc
+choose the directory where the jpg and txt fill where.
+for steginography use the command: copy /b "img file name".jpg+"text file name".txt "output file name".txt
+the output file were created and saved in the same file were the image and text is there.
+![Screenshot 2024-07-19 100005](https://github.com/user-attachments/assets/19481a93-3c91-40c5-a1fb-f876424fed5f)
+for the zip file do the same as the txt file way. instead of txt rewrite as zip file name and extention as zip.
+![Screenshot 2024-07-19 100051](https://github.com/user-attachments/assets/cfe5a05a-1d75-44cc-8e03-f1e1c0d3565f)
